@@ -428,4 +428,8 @@ VIDEO = {'slug': '48_mathematics_and_chaos',
           'educational'],
  'hashtags': '#Shorts #Mathematics #Chaostheory'}
 
+DURATION=36
+BEAT=6
 
+if __name__ == "__main__":
+    main()
