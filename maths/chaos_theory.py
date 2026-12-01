@@ -389,3 +389,43 @@ def henon(state,t):
 def scene(state,t):
     return {'math_chaos':mathematics,'cobweb':cobweb,'bifurcation':bifurcation,'henon':henon}[VIDEO['scene']](state,t)
 
+
+VIDEO = {'slug': '48_mathematics_and_chaos',
+ 'title': 'Mathematics and chaos',
+ 'headline': 'Mathematics\nand chaos',
+ 'scene': 'math_chaos',
+ 'eyebrow': 'DETERMINISTIC CHAOS',
+ 'accent': '#ffc078',
+ 'panel': '#0a1724',
+ 'model': 'LOGISTIC MAP / COMPARED ORBITS',
+ 'seed': 4865,
+ 'sound': 57,
+ 'description': 'The same recurrence produces a steady value or seemingly irregular behavior depending '
+                'on one parameter. A tiny difference in initial state shows why long-term prediction '
+                'can fail.',
+ 'method': 'Direct logistic iteration at r=2.80 and r=3.91, with initial values 0.213 and 0.2131 in the '
+           'chaotic comparison.',
+ 'sources': [('R. M. May (1976), Simple mathematical models with very complicated dynamics',
+              'https://doi.org/10.1038/261459a0')],
+ 'cues': ['Order and chaos',
+          'One equation',
+          'Stable motion',
+          'Tiny initial difference',
+          'The futures diverge',
+          'Deterministic, not random'],
+ 'beats': ['What if the same mathematical rule could produce both order and chaos?',
+           'This is the logistic map. Each value is calculated from the previous one.',
+           'At this lower parameter, the sequence approaches a single stable value.',
+           'At a higher parameter, two almost identical starting values begin to separate.',
+           'Eventually, their paths are very different, even though their rule is identical.',
+           'That sensitivity is a signature of deterministic chaos. No randomness was added.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'chaos theory',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Chaostheory'}
+
+
