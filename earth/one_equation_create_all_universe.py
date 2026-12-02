@@ -415,3 +415,6 @@ VIDEO = {'slug': '49_one_equation_creates_this_entire_universe',
 DURATION=36
 BEAT=6
 
+
+if __name__ == "__main__":
+    main()
