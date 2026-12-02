@@ -373,3 +373,45 @@ def sierpinski(state,t):
 def scene(state,t):
     return sierpinski(state,t) if VIDEO['scene']=='sierpinski' else mandel_scene(state,t)
 
+
+VIDEO = {'slug': '49_one_equation_creates_this_entire_universe',
+ 'title': 'One Equation Creates This Entire Universe',
+ 'headline': 'One Equation Creates\nThis Entire Universe',
+ 'scene': 'universe',
+ 'eyebrow': 'QUADRATIC ITERATION',
+ 'accent': '#8cebdd',
+ 'panel': '#0a1724',
+ 'model': 'MANDELBROT / FINITE ESCAPE-TIME',
+ 'seed': 4966,
+ 'sound': 62,
+ 'description': 'An entire landscape of intricate mathematical detail emerges from a one-line '
+                'recurrence. Watch the computation reveal the Mandelbrot set.',
+ 'method': 'Each complex c is iterated from z=0 using z←z²+c. Points escaping radius 2 are colored by '
+           'smooth escape time. Finite iteration and double precision limit detail; dark pixels are not '
+           'guaranteed to be inside.',
+ 'sources': [('Boston University — The Mandelbrot Set',
+              'https://math.bu.edu/DYSYS/FRACGEOM/node2.html')],
+ 'cues': ['One complex equation',
+          'Start at zero',
+          'Square and add',
+          'Color the escaping points',
+          'A boundary takes shape',
+          'Simple rule, rich geometry'],
+ 'beats': ['Every point in this mathematical universe begins with the same tiny equation.',
+           'Start at zero, then square the number and add a chosen complex constant.',
+           'Repeat that operation. Different constants send the orbit along different paths.',
+           'If the magnitude passes two, we color the point according to its escape time.',
+           'The unescaped region traces the familiar shape of the Mandelbrot set.',
+           'A single rule generates this astonishingly rich geometry.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'fractal geometry',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Fractalgeometry',
+ 'palette': ['#09172b', '#133b63', '#367992', '#6fd7cf', '#fff4c5', '#dc8256', '#261631', '#09172b']}
+DURATION=36
+BEAT=6
+
