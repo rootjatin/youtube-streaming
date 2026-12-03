@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 import argparse
@@ -373,6 +372,7 @@ def sierpinski(state,t):
 def scene(state,t):
     return sierpinski(state,t) if VIDEO['scene']=='sierpinski' else mandel_scene(state,t)
 
+
 VIDEO = {'slug': '50_the_mandelbrot_set_never_ends',
  'title': 'The Mandelbrot Set Never Ends',
  'headline': 'The Mandelbrot Set\nNever Ends',
@@ -414,4 +414,5 @@ VIDEO = {'slug': '50_the_mandelbrot_set_never_ends',
 DURATION=36
 BEAT=6
 
-
+if __name__ == "__main__":
+    main()
