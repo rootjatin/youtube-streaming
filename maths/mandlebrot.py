@@ -373,4 +373,45 @@ def sierpinski(state,t):
 def scene(state,t):
     return sierpinski(state,t) if VIDEO['scene']=='sierpinski' else mandel_scene(state,t)
 
+VIDEO = {'slug': '50_the_mandelbrot_set_never_ends',
+ 'title': 'The Mandelbrot Set Never Ends',
+ 'headline': 'The Mandelbrot Set\nNever Ends',
+ 'scene': 'mandelbrot',
+ 'eyebrow': 'BOUNDARY AT ALL SCALES',
+ 'accent': '#ffd397',
+ 'panel': '#0a1724',
+ 'model': 'MANDELBROT / LOGARITHMIC ZOOM',
+ 'seed': 5067,
+ 'sound': 67,
+ 'description': 'Travel toward a richly structured boundary region of the Mandelbrot set. New detail '
+                'appears at successively smaller scales.',
+ 'method': 'Actual finite escape-time rendering at complex center -0.745+0.115i with continuously '
+           'shrinking span. Display limits are finite; the mathematical boundary has structure on '
+           'arbitrarily small scales.',
+ 'sources': [('Boston University — The Mandelbrot Set',
+              'https://math.bu.edu/DYSYS/FRACGEOM/node2.html')],
+ 'cues': ['The full set',
+          'Enter the boundary',
+          'Filaments appear',
+          'New structure emerges',
+          'Smaller scales',
+          'Finite window on infinity'],
+ 'beats': ['This is the Mandelbrot set, drawn from repeated complex squaring.',
+           'Move toward its boundary, where small changes in the constant change the orbit.',
+           'As the view becomes smaller, delicate features come into focus.',
+           'The boundary contains intricate shapes at many different scales.',
+           'There is no fixed smallest scale in the mathematical construction.',
+           'We can only render a finite window, but the mathematics keeps going.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'fractal geometry',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Fractalgeometry',
+ 'palette': ['#071922', '#185271', '#23a4ae', '#e1f9bd', '#f3c96c', '#bb6652', '#1b2d61', '#071922']}
+DURATION=36
+BEAT=6
+
 
