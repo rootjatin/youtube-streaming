@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://youtube.com/shorts/RTsTxpe4KQo?feature=share
+'''
+Source 
+MODEL & LIMITATIONS
+Recomputes the quadratic escape-time field per frame about -0.743643887037151+0.131825904205330i. The zoom is finite and uses double-precision arithmetic; no artificial enlargement is presented as new detail.
+'''
 import argparse
 from functools import lru_cache
 import math
