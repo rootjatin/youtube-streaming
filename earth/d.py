@@ -370,3 +370,50 @@ def sierpinski(state,t):
 
 
 
+def scene(state,t):
+    return sierpinski(state,t) if VIDEO['scene']=='sierpinski' else mandel_scene(state,t)
+
+
+VIDEO = {'slug': '51_i_zoomed_into_infinity',
+ 'title': 'I Zoomed Into Infinity',
+ 'headline': 'I Zoomed Into\nInfinity',
+ 'scene': 'infinity',
+ 'eyebrow': 'DEEP FRACTAL ZOOM',
+ 'accent': '#ff9ccc',
+ 'panel': '#0a1724',
+ 'model': 'MANDELBROT / 64-BIT NUMERICS',
+ 'seed': 5168,
+ 'sound': 72,
+ 'description': 'A continuous zoom heads toward a famous seahorse-valley boundary coordinate, reaching '
+                'more than a million times the starting magnification.',
+ 'method': 'Recomputes the quadratic escape-time field per frame about '
+           '-0.743643887037151+0.131825904205330i. The zoom is finite and uses double-precision '
+           'arithmetic; no artificial enlargement is presented as new detail.',
+ 'sources': [('Boston University — The Mandelbrot Set',
+              'https://math.bu.edu/DYSYS/FRACGEOM/node2.html')],
+ 'cues': ['A familiar outline',
+          'Choose one point',
+          'Zoom exponentially',
+          'Thousands of times closer',
+          'Over a million times',
+          'Infinity is mathematical'],
+ 'beats': ['We begin with the familiar outline of the Mandelbrot set.',
+           'Now choose a tiny spot along its endlessly intricate boundary.',
+           'Every few seconds, the visible window shrinks by an increasing factor.',
+           'At thousands of times magnification, new filaments and swirls appear.',
+           'The computed view eventually reaches more than a million times its starting scale.',
+           'This zoom is finite. The mathematical object itself has no final resolution.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'fractal geometry',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Fractalgeometry',
+ 'palette': ['#100c23', '#322768', '#7354b2', '#ff7fa8', '#ffdaa1', '#6730a3', '#101b36', '#100c23']}
+DURATION=36
+BEAT=6
+
+
+
