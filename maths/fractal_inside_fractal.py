@@ -2,6 +2,13 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output  : https://youtube.com/shorts/b0AoIMKj7DI?feature=share
+
+'''
+Sources
+Boston University — The Mandelbrot Set — https://math.bu.edu/DYSYS/FRACGEOM/node2.html
+
+'''
+
 import argparse
 from functools import lru_cache
 import math
