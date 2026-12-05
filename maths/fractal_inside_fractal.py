@@ -12,7 +12,7 @@ import wave
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-
+Q
 W,H=540,960
 TAU=2*math.pi
 RESAMPLE=Image.Resampling.LANCZOS
@@ -415,3 +415,6 @@ DURATION=36
 BEAT=6
 
 
+
+if __name__ == "__main__":
+    main()
