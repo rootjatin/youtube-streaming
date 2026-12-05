@@ -373,4 +373,45 @@ def sierpinski(state,t):
 def scene(state,t):
     return sierpinski(state,t) if VIDEO['scene']=='sierpinski' else mandel_scene(state,t)
 
+VIDEO = {'slug': '52_a_fractal_hidden_inside_a_fractal',
+ 'title': 'A Fractal Hidden Inside a Fractal',
+ 'headline': 'A Fractal Hidden\nInside a Fractal',
+ 'scene': 'mini',
+ 'eyebrow': 'MINIATURE MANDELBROTS',
+ 'accent': '#f5d4a0',
+ 'panel': '#0a1724',
+ 'model': 'MANDELBROT / PERIOD-3 REGION',
+ 'seed': 5269,
+ 'sound': 77,
+ 'description': 'A zoom toward the negative real axis uncovers a miniature Mandelbrot-like structure '
+                'embedded in the larger set.',
+ 'method': 'The same quadratic escape-time calculation is recomputed with a moving center targeting '
+           '-1.765, shrinking horizontal span from 3.2 to 0.06. The miniature is a related copy, not an '
+           'exact geometric scaled clone.',
+ 'sources': [('Boston University — The Mandelbrot Set',
+              'https://math.bu.edu/DYSYS/FRACGEOM/node2.html')],
+ 'cues': ['A tiny region',
+          'Follow the real axis',
+          'Approaching the copy',
+          'The miniature appears',
+          'Familiar geometry returns',
+          'Related, not identical'],
+ 'beats': ['Inside this vast fractal, we can look for a surprisingly familiar little shape.',
+           'Zoom toward a region along the negative real axis of the complex plane.',
+           'Tiny filaments resolve into an intricate local boundary.',
+           'A miniature Mandelbrot shape becomes visible inside the larger structure.',
+           'It has bulbs and a central body surrounded by complicated decorations.',
+           'These copies are closely related, but not generally exact geometric replicas.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'fractal geometry',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Fractalgeometry',
+ 'palette': ['#100f29', '#4e2772', '#be6b8e', '#fde0a4', '#70b5bd', '#28545b', '#272750', '#100f29']}
+DURATION=36
+BEAT=6
+
 
