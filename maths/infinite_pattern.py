@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 import argparse
@@ -374,4 +373,44 @@ def scene(state,t):
     return sierpinski(state,t) if VIDEO['scene']=='sierpinski' else mandel_scene(state,t)
 
 
+VIDEO = {'slug': '53_this_pattern_repeats_forever',
+ 'title': 'This Pattern Repeats Forever',
+ 'headline': 'This Pattern Repeats\nForever',
+ 'scene': 'sierpinski',
+ 'eyebrow': 'EXACT SELF-SIMILARITY',
+ 'accent': '#82ead8',
+ 'panel': '#0a1724',
+ 'model': 'SIERPINSKI TRIANGLE / RECURSION',
+ 'seed': 5370,
+ 'sound': 82,
+ 'description': 'A triangle is divided again and again into three smaller copies, exposing an exact and '
+                'beautifully simple recursive symmetry.',
+ 'method': 'Constructs the Sierpinski triangle by repeated midpoint subdivision, retaining three corner '
+           'triangles per level. A finite number of levels is drawn; the limiting construction '
+           'continues indefinitely.',
+ 'sources': [],
+ 'cues': ['Start with one triangle',
+          'Remove the middle',
+          'Repeat on each corner',
+          'Every copy has the rule',
+          'Thousands of tiny pieces',
+          'No final recursion level'],
+ 'beats': ['Start with a single triangle and connect the midpoints of its sides.',
+           'Remove the central triangle, leaving three smaller copies of the original.',
+           'Apply exactly the same operation to every remaining triangle.',
+           'Each corner contains a smaller version of the entire construction.',
+           'After enough iterations, thousands of tiny triangles form the same pattern.',
+           'The animation stops, but the mathematical recursion can continue forever.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'fractal geometry',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Fractalgeometry'}
+DURATION=36
+BEAT=6
 
+if __name__ == "__main__":
+    main()
