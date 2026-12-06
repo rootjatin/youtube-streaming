@@ -370,4 +370,8 @@ def sierpinski(state,t):
     return im
 
 
+def scene(state,t):
+    return sierpinski(state,t) if VIDEO['scene']=='sierpinski' else mandel_scene(state,t)
+
+
 
