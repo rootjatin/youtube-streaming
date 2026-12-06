@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # OUtput : https://youtube.com/shorts/sXvbX8C7Wp0?feature=share
-# No Source 
+# No Sources
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 import argparse
 from functools import lru_cache
