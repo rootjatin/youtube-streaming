@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
-# Output https://youtube.com/shorts/hQ51l9ipQRk?feature=share
+# Output : https://youtube.com/shorts/hQ51l9ipQRk?feature=share
+'''
+Sources
+R. M. May (1976), Simple mathematical models with very complicated dynamics — https://doi.org/10.1038/261459a0
+'''
 import argparse
 from functools import lru_cache
 import math
