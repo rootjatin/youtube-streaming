@@ -386,4 +386,43 @@ def scene(state,t):
 
 
 
+VIDEO = {'slug': '54_chaos_from_a_single_equation',
+ 'title': 'Chaos From a Single Equation',
+ 'headline': 'Chaos From a\nSingle Equation',
+ 'scene': 'cobweb',
+ 'eyebrow': 'THE LOGISTIC MAP',
+ 'accent': '#ffc078',
+ 'panel': '#0a1724',
+ 'model': 'LOGISTIC MAP / COBWEB DIAGRAM',
+ 'seed': 5471,
+ 'sound': 42,
+ 'description': 'Follow one value around a parabolic cobweb and watch its orbit become irregular '
+                'through deterministic iteration.',
+ 'method': 'Cobweb uses the exact map f(x)=3.93x(1-x) from x0=0.193; vertical segments evaluate f, '
+           'horizontal segments feed the output back as input. No random values are generated.',
+ 'sources': [('R. M. May (1976), Simple mathematical models with very complicated dynamics',
+              'https://doi.org/10.1038/261459a0')],
+ 'cues': ['One parabola',
+          'Choose a starting point',
+          'Feed the output back',
+          'Repeat the operation',
+          'The path stays irregular',
+          'Chaos without randomness'],
+ 'beats': ['This parabola represents a single equation capable of chaotic behavior.',
+           'Pick a starting value on the horizontal axis. Move up to the curve.',
+           'Move across to the diagonal to make the output the next input.',
+           'Keep repeating those two steps. The path builds a mathematical cobweb.',
+           'For this parameter, the orbit keeps wandering without a simple repeating cycle.',
+           'All of this came from one deterministic equation, not a random number generator.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'chaos theory',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Chaostheory'}
+DURATION=36
+BEAT=6
+
 
