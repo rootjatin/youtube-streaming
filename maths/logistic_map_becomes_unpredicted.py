@@ -384,5 +384,43 @@ def henon(state,t):
 def scene(state,t):
     return {'math_chaos':mathematics,'cobweb':cobweb,'bifurcation':bifurcation,'henon':henon}[VIDEO['scene']](state,t)
 
+VIDEO = {'slug': '55_the_logistic_map_becomes_unpredictable',
+ 'title': 'The Logistic Map Becomes Unpredictable',
+ 'headline': 'The Logistic Map\nBecomes Unpredictable',
+ 'scene': 'bifurcation',
+ 'eyebrow': 'THE ROAD TO CHAOS',
+ 'accent': '#86e8d7',
+ 'panel': '#0a1724',
+ 'model': 'LOGISTIC MAP / BIFURCATION DIAGRAM',
+ 'seed': 5572,
+ 'sound': 47,
+ 'description': 'Increase the growth parameter and reveal fixed points, period doubling and chaotic '
+                'bands in the logistic map.',
+ 'method': '960 parameter values from r=2.7 to 4 are iterated from x0=0.413. After 900 transient steps, '
+           '160 subsequent values are plotted per parameter. Finite parameter and iteration sampling.',
+ 'sources': [('R. M. May (1976), Simple mathematical models with very complicated dynamics',
+              'https://doi.org/10.1038/261459a0')],
+ 'cues': ['A stable fixed point',
+          'The first split',
+          'Period doubling',
+          'A cascade of splits',
+          'Chaotic bands emerge',
+          'Windows of order'],
+ 'beats': ['The logistic map starts out approaching just one stable value.',
+           'Increase its parameter and the steady state splits into two alternating values.',
+           'Increase it further and the two-cycle splits again into a four-cycle.',
+           'The splits occur closer and closer together, leading toward chaotic behavior.',
+           'Beyond the cascade, many long-term values appear instead of a simple cycle.',
+           'Even among the chaotic bands, there are windows where regular cycles return.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'chaos theory',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Chaostheory'}
+DURATION=36
+BEAT=6
 
 
