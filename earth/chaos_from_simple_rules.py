@@ -384,5 +384,41 @@ def henon(state,t):
 def scene(state,t):
     return {'math_chaos':mathematics,'cobweb':cobweb,'bifurcation':bifurcation,'henon':henon}[VIDEO['scene']](state,t)
 
+VIDEO = {'slug': '56_when_simple_rules_create_chaos',
+ 'title': 'When Simple Rules Create Chaos',
+ 'headline': 'When Simple Rules\nCreate Chaos',
+ 'scene': 'henon',
+ 'eyebrow': 'THE HÉNON MAP',
+ 'accent': '#ffb98b',
+ 'panel': '#0a1724',
+ 'model': 'HÉNON MAP / 2-D ITERATION',
+ 'seed': 5673,
+ 'sound': 52,
+ 'description': 'A point is moved repeatedly using two elementary update rules. Layer by layer, the '
+                'orbit draws a strange attractor.',
+ 'method': 'Numerical Hénon map with a=1.4 and b=0.3, starting at (0.1,0.1). First 100 transient steps '
+           'omitted; remaining points reveal the attractor.',
+ 'sources': [('M. Hénon (1976), A two-dimensional mapping with a strange attractor',
+              'https://doi.org/10.1007/BF01608556')],
+ 'cues': ['Two simple updates',
+          'No randomness',
+          'Stretching and folding',
+          'A curved shape emerges',
+          'Thin layers appear',
+          'A strange attractor'],
+ 'beats': ['A point on this plane is moved again and again by two simple mathematical updates.',
+           'Each location depends only on the previous location. Nothing is randomized.',
+           'The nonlinear update stretches and folds parts of the phase plane.',
+           'As thousands of points accumulate, a distinctive curved structure appears.',
+           'Zooming into its fine bands would reveal increasingly delicate layers.',
+           'This is the Hénon attractor: complexity created by simple rules.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'chaos theory',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Chaostheory'}
 
 
