@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://www.youtube.com/shorts/FWBeXki2YzU
+'''
+Sources
+M. Hénon (1976), A two-dimensional mapping with a strange attractor — https://doi.org/10.1007/BF01608556
+'''
 import argparse
 from functools import lru_cache
 import math
