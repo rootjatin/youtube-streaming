@@ -386,4 +386,42 @@ def scene(state,t):
     return {'three':three,'double':single,'ensemble':ensemble,'tiny':tiny}[VIDEO['scene']](state,t)
 
 
-
+VIDEO = {'slug': '57_three_pendulums_three_completely_different_futures',
+ 'title': 'Three Pendulums, Three Completely Different Futures',
+ 'headline': 'Three Pendulums,\nThree Completely\nDifferent Futures',
+ 'scene': 'three',
+ 'eyebrow': 'SENSITIVE INITIAL CONDITIONS',
+ 'accent': '#9be9e3',
+ 'panel': '#0a1724',
+ 'model': 'DOUBLE PENDULUM / RK4',
+ 'seed': 5774,
+ 'sound': 57,
+ 'description': 'Three identical double pendulums are released from angles differing by tiny amounts. '
+                'Their paths gradually become dramatically different.',
+ 'method': 'Equal 1 m massless rods, equal point masses, gravity 9.81 m/s², no friction. RK4 with '
+           'dt=0.01s through 48 simulated seconds. Initial first-angle offsets 0, 0.0005 and 0.001 '
+           'radians; finite numerical precision.',
+ 'sources': [('MIT — Double pendulum equations of motion',
+              'https://underactuated-r1.csail.mit.edu/multibody.html')],
+ 'cues': ['Three nearly identical starts',
+          'Gravity drives each one',
+          'Their paths begin to separate',
+          'Different flips and swings',
+          'The futures diverge',
+          'Same laws, different paths'],
+ 'beats': ['These three double pendulums start from almost exactly the same angles.',
+           'All three have identical lengths, masses, gravity and zero starting speed.',
+           'At first their swings are close. Then the tiny differences start to matter.',
+           'A flip in one pendulum can happen differently in the next.',
+           'Their trajectories become visibly different, despite sharing the same equations.',
+           'That is sensitivity to initial conditions: the same laws, different futures.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'double pendulum',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Doublependulum'}
+DURATION=36
+BEAT=6
