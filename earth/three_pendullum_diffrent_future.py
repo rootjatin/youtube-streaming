@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
+'''
+Sources
+MIT — Double pendulum equations of motion — https://underactuated-r1.csail.mit.edu/multibody.html
+'''
 # output : https://youtube.com/shorts/ojcm5rMXTCc?feature=share
 import argparse
 from functools import lru_cache
