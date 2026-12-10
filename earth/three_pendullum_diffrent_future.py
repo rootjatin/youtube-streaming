@@ -425,3 +425,6 @@ VIDEO = {'slug': '57_three_pendulums_three_completely_different_futures',
  'hashtags': '#Shorts #Mathematics #Doublependulum'}
 DURATION=36
 BEAT=6
+
+if __name__ == "__main__":
+    main()
