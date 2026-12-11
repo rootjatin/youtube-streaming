@@ -426,3 +426,6 @@ VIDEO = {'slug': '58_the_double_pendulum_is_pure_chaos',
 DURATION=36
 BEAT=6
 
+
+if __name__ == "__main__":
+    main()
