@@ -386,3 +386,43 @@ def scene(state,t):
     return {'three':three,'double':single,'ensemble':ensemble,'tiny':tiny}[VIDEO['scene']](state,t)
 
 
+VIDEO = {'slug': '58_the_double_pendulum_is_pure_chaos',
+ 'title': 'The Double Pendulum Is Pure Chaos',
+ 'headline': 'The Double Pendulum\nIs Pure Chaos',
+ 'scene': 'double',
+ 'eyebrow': 'NONLINEAR MECHANICS',
+ 'accent': '#ffba81',
+ 'panel': '#0a1724',
+ 'model': 'IDEAL DOUBLE PENDULUM / RK4',
+ 'seed': 5875,
+ 'sound': 62,
+ 'description': 'A single double pendulum draws a luminous trail as it swings, rotates, and transfers '
+                'energy between its two arms.',
+ 'method': 'Equal point masses and unit massless rods, no damping, RK4 dt=0.01s, initial angles 2.05 '
+           'and 1.79 rad. This high-energy example is irregular; not every double-pendulum trajectory '
+           'is chaotic.',
+ 'sources': [('MIT — Double pendulum equations of motion',
+              'https://underactuated-r1.csail.mit.edu/multibody.html')],
+ 'cues': ['Two hinged arms',
+          'Energy moves between them',
+          'Coupled motion',
+          'The lower arm flips',
+          'A trail of motion',
+          'Deterministic complexity'],
+ 'beats': ['A double pendulum looks like a simple object: just two linked swinging arms.',
+           'But each arm changes the motion of the other as they exchange energy.',
+           'Gravity and the coupling make these equations nonlinear.',
+           'At this high-energy starting configuration, the motion is markedly irregular.',
+           'The glowing trail records the path of the lower mass through time.',
+           'The motion is deterministic, yet its long-term behavior can be chaotic.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'double pendulum',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Doublependulum'}
+DURATION=36
+BEAT=6
+
