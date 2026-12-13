@@ -1,4 +1,9 @@
 # Output : https://youtube.com/shorts/gvxHVZGktL0
+'''
+Sources
+E. N. Lorenz (1963), Deterministic Nonperiodic Flow — https://journals.ametsoc.org/view/journals/atsc/20/2/1520-0469_1963_020_0130_dnf_2_0_co_2.xml
+'''
+
 import argparse
 from functools import lru_cache
 import math
