@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # output :https://www.youtube.com/shorts/6hSbYeLEhg4
+'''
+Sources
+E. N. Lorenz (1963), Deterministic Nonperiodic Flow — https://journals.ametsoc.org/view/journals/atsc/20/2/1520-0469_1963_020_0130_dnf_2_0_co_2.xml
+'''
 import argparse
 from functools import lru_cache
 import math
