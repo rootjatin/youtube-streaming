@@ -370,4 +370,45 @@ def scene(state,t):
     return {'butterfly':butterfly,'attractor':attractor,'never':never_repeats}[VIDEO['scene']](state,t)
 
 
+VIDEO = {'slug': '62_a_strange_attractor_appears_from_chaos',
+ 'title': 'A Strange Attractor Appears From Chaos',
+ 'headline': 'A Strange Attractor\nAppears From Chaos',
+ 'scene': 'attractor',
+ 'eyebrow': 'GEOMETRY OF CHAOS',
+ 'accent': '#94eadc',
+ 'panel': '#0a1724',
+ 'model': 'LORENZ SYSTEM / 180 STATES',
+ 'seed': 6279,
+ 'sound': 82,
+ 'description': 'A scattered cloud of initial conditions moves toward the characteristic two-lobed '
+                'Lorenz attractor.',
+ 'method': 'RK4 integration of 180 initial states sampled from a fixed box using the classical Lorenz '
+           'parameters. Trails display a recent time window; the projection rotates slightly to expose '
+           'the structure.',
+ 'sources': [('E. N. Lorenz (1963), Deterministic Nonperiodic Flow',
+              'https://journals.ametsoc.org/view/journals/atsc/20/2/1520-0469_1963_020_0130_dnf_2_0_co_2.xml')],
+ 'cues': ['A scattered cloud',
+          'The flow evolves',
+          'States gather',
+          'Two lobes emerge',
+          'Motion stays irregular',
+          'The strange attractor'],
+ 'beats': ['Start with a scattered cloud of points in a three-dimensional state space.',
+           'Each point follows exactly the same three Lorenz equations.',
+           'As the points evolve, they approach a shared geometric structure.',
+           'Two distinctive lobes emerge from the complicated trajectories.',
+           'Individual paths remain irregular even as the cloud stays near that structure.',
+           'This is a strange attractor: chaotic motion organized by an underlying geometry.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'lorenz attractor',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Lorenzattractor'}
+DURATION=36
+BEAT=6
 
+if __name__ == "__main__":
+    main()
