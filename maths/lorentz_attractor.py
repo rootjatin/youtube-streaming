@@ -370,4 +370,45 @@ def scene(state,t):
     return {'butterfly':butterfly,'attractor':attractor,'never':never_repeats}[VIDEO['scene']](state,t)
 
 
+VIDEO = {'slug': '63_the_lorenz_attractor_never_repeats',
+ 'title': 'The Lorenz Attractor Never Repeats',
+ 'headline': 'The Lorenz Attractor\nNever Repeats',
+ 'scene': 'never',
+ 'eyebrow': 'DETERMINISTIC NONPERIODIC FLOW',
+ 'accent': '#a8caff',
+ 'panel': '#0a1724',
+ 'model': 'LORENZ SYSTEM / SINGLE ORBIT',
+ 'seed': 6380,
+ 'sound': 42,
+ 'description': 'A single computed Lorenz orbit traces the iconic two-lobed form, revisiting '
+                'neighborhoods without settling into an ordinary periodic loop.',
+ 'method': 'Classical Lorenz equations integrated with RK4 dt=0.008s for 100 simulated seconds from '
+           '(1,1,1). The finite rendering illustrates nonperiodic behavior; it does not prove '
+           'non-repetition of every possible orbit.',
+ 'sources': [('E. N. Lorenz (1963), Deterministic Nonperiodic Flow',
+              'https://journals.ametsoc.org/view/journals/atsc/20/2/1520-0469_1963_020_0130_dnf_2_0_co_2.xml')],
+ 'cues': ['Three coupled equations',
+          'A single path',
+          'Two familiar lobes',
+          'Nearly repeated loops',
+          'No simple period',
+          'Order inside chaos'],
+ 'beats': ['A single point follows three coupled equations through this state space.',
+           'The line is its accumulated path, calculated one time step at a time.',
+           'It loops around one lobe and then switches to the other.',
+           'The path revisits familiar neighborhoods without following a simple periodic route.',
+           'This example illustrates the nonperiodic motion studied by Edward Lorenz.',
+           'The outline remains recognizable, even when the precise motion is unpredictable.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'lorenz attractor',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Lorenzattractor'}
+DURATION=36
+BEAT=6
 
+if __name__ == "__main__":
+    main()
