@@ -316,4 +316,37 @@ def scene(state,t):
     center(im,500 if count==1 else 748,f'RIDGES  {count:02}     HEIGHT  {a[0,i]}',GOLD)
     return im
 
+VIDEO = {'slug': '01_pi_landscape',
+ 'title': 'I Turned Pi Into a Landscape',
+ 'headline': 'I Turned Pi\nInto a Landscape',
+ 'eyebrow': 'DIGIT TERRAIN',
+ 'accent': '#83f3e4',
+ 'panel': '#0a1724',
+ 'model': 'HEIGHTMAP',
+ 'seed': 441,
+ 'sound': 48,
+ 'description': 'I used the digits after pi’s decimal point to build these '
+                'mountains. The digits are real. The mountains come from the '
+                'way I drew them.',
+ 'method': 'The first three heights are one, four and one. Every 41 digits, I '
+           'start a new ridge behind the last one.',
+ 'sources': [('DIGIT TERRAIN', 'https://en.wikipedia.org/wiki/Pi')],
+ 'cues': ('A mountain range from pi',
+          'One digit, one height',
+          'Read from left to right',
+          'A new row of peaks',
+          'Follow the gold line',
+          'A landscape from 492 digits'),
+ 'beats': ('I used the digits after pi’s decimal point to build these '
+           'mountains.',
+           'Zero sits at the base. Nine marks the highest possible peak.',
+           'The first three heights are one, four and one.',
+           'Every 41 digits, I start a new ridge behind the last one.',
+           'The bright edge joins the heights. I smoothed the slopes between '
+           'them.',
+           'The digits are real. The mountains come from the way I drew them.'),
+ 'tags': ['shorts', 'math', 'heightmap', 'python', 'math visualization'],
+ 'hashtags': '#Shorts #Math #Python'}
 
+if __name__ == "__main__":
+    main()
