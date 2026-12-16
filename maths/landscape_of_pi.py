@@ -2,6 +2,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 #Output : https://youtube.com/shorts/Q579YzqHbrg?feature=share
+'''
+Sources
+DIGIT TERRAIN — https://en.wikipedia.org/wiki/Pi
+'''
 import argparse
 from functools import lru_cache
 import math
