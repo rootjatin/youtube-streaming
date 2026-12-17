@@ -344,3 +344,6 @@ VIDEO = {'slug': '02_pi_digits',
           'math visualization'],
  'hashtags': '#Shorts #Math #Python'}
 
+
+if __name__ == "__main__":
+    main()
