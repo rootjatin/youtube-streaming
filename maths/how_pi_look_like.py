@@ -309,4 +309,38 @@ def scene(state,t):
         center(im,691-h,q,WHITE,13,x)
     return im
 
+VIDEO = {'slug': '02_pi_digits',
+ 'title': 'What the Digits of Pi Look Like',
+ 'headline': 'What the Digits\nof Pi Look Like',
+ 'eyebrow': 'DECIMAL MOSAIC',
+ 'accent': '#ffc078',
+ 'panel': '#0a1724',
+ 'model': 'DIGIT FREQUENCIES',
+ 'seed': 442,
+ 'sound': 50,
+ 'description': 'Here’s pi in ten colors, starting just after the decimal '
+                'point. A thousand digits can’t tell us how often each digit '
+                'appears forever.',
+ 'method': 'The bars count how often each color appears. Even identical digits '
+           'can land right beside each other.',
+ 'sources': [('DECIMAL MOSAIC', 'https://en.wikipedia.org/wiki/Pi')],
+ 'cues': ('A color for every digit',
+          'Read across each row',
+          'Watch the counts climb',
+          'Look for matching neighbors',
+          'A thousand decimal places',
+          'Is pi evenly distributed?'),
+ 'beats': ('Here’s pi in ten colors, starting just after the decimal point.',
+           'Each square holds one digit. Read left to right, then down.',
+           'The bars count how often each color appears.',
+           'Even identical digits can land right beside each other.',
+           'Watch the grid fill with the first thousand decimal places of pi.',
+           'A thousand digits can’t tell us how often each digit appears '
+           'forever.'),
+ 'tags': ['shorts',
+          'math',
+          'digit frequencies',
+          'python',
+          'math visualization'],
+ 'hashtags': '#Shorts #Math #Python'}
 
