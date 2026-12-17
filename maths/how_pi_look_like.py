@@ -2,7 +2,8 @@
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://www.youtube.com/shorts/ry9sRWtEXXc
 '''
-
+Sources
+DECIMAL MOSAIC — https://en.wikipedia.org/wiki/Pi
 '''
 
 import argparse
