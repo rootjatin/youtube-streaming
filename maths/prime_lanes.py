@@ -298,3 +298,35 @@ def scene(state,t):
     return im
 
 
+VIDEO = {'slug': '03_prime_lanes',
+ 'title': 'Prime Numbers Form a Hidden Pattern',
+ 'headline': 'Prime Numbers Form\na Hidden Pattern',
+ 'eyebrow': 'PRIME NUMBERS',
+ 'accent': '#9fe6ff',
+ 'panel': '#0a1724',
+ 'model': 'MODULO SIX',
+ 'seed': 443,
+ 'sound': 52,
+ 'description': 'Write the counting numbers in rows of six. Where will the '
+                'primes land? Twenty-five sits in a surviving column too. Five '
+                'times five rules it out.',
+ 'method': 'Except for two itself, every even number is out. Three gets to '
+           'stay. Its larger multiples don’t.',
+ 'sources': [('PRIME NUMBERS', 'https://en.wikipedia.org/wiki/Prime_number')],
+ 'cues': ('Six numbers per row',
+          'Find the primes',
+          'Remove multiples of two',
+          'Now remove multiples of three',
+          'Two columns survive',
+          'But look at 25'),
+ 'beats': ('Write the counting numbers in rows of six. Where will the primes '
+           'land?',
+           'A prime has exactly two positive divisors, one and itself.',
+           'Except for two itself, every even number is out.',
+           'Three gets to stay. Its larger multiples don’t.',
+           'Every prime above three sits one step before or after a multiple '
+           'of six.',
+           'Twenty-five sits in a surviving column too. Five times five rules '
+           'it out.'),
+ 'tags': ['shorts', 'math', 'modulo six', 'python', 'math visualization'],
+ 'hashtags': '#Shorts #Math #Python'}
