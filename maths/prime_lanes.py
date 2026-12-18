@@ -330,3 +330,7 @@ VIDEO = {'slug': '03_prime_lanes',
            'it out.'),
  'tags': ['shorts', 'math', 'modulo six', 'python', 'math visualization'],
  'hashtags': '#Shorts #Math #Python'}
+
+
+if __name__ == "__main__":
+    main()
