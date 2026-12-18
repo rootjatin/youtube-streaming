@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://www.youtube.com/shorts/NUnLVbAeZxM
+'''
+Sources
+PRIME NUMBERS — https://en.wikipedia.org/wiki/Prime_number
+'''
 import argparse
 from functools import lru_cache
 import math
