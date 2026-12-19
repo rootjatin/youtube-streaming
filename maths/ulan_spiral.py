@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 #Output : https://youtube.com/shorts/GaLNo9XUlJM?feature=share
+'''
+Sources
+NUMBER SPIRAL — https://en.wikipedia.org/wiki/Ulam_spiral
+'''
 import argparse
 from functools import lru_cache
 import math
