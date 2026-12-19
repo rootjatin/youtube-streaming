@@ -314,4 +314,37 @@ def scene(state,t):
     center(im,748,'GOLD = PRIME    PINK = COMPOSITE' if b>=4 else 'SQUARE SPIRAL',GOLD,16)
     return im
 
+VIDEO = {'slug': '04_ulam_spiral',
+ 'title': 'The Ulam Spiral Should Not Look Like This',
+ 'headline': 'The Ulam Spiral\nShould Not Look\nLike This',
+ 'eyebrow': 'NUMBER SPIRAL',
+ 'accent': '#83f3e4',
+ 'panel': '#0a1724',
+ 'model': 'PRIME DIAGONALS',
+ 'seed': 444,
+ 'sound': 54,
+ 'description': 'Put one in the center. Walk right, turn up and keep '
+                'spiraling. Those bright streaks are rich in primes, but they '
+                'have gaps.',
+ 'method': 'The numbers are getting smaller. Watch the slanted lines. Along a '
+           'diagonal, the gaps between successive numbers grow by a fixed '
+           'amount.',
+ 'sources': [('NUMBER SPIRAL', 'https://en.wikipedia.org/wiki/Ulam_spiral')],
+ 'cues': ('Start with one',
+          'Light up the primes',
+          'Pull back a little',
+          'Why diagonals?',
+          'Follow one diagonal',
+          'Structure with gaps'),
+ 'beats': ('Put one in the center. Walk right, turn up and keep spiraling.',
+           'I’m lighting up only the prime numbers as the spiral grows.',
+           'The numbers are getting smaller. Watch the slanted lines.',
+           'Along a diagonal, the gaps between successive numbers grow by a '
+           'fixed amount.',
+           'Here’s one run on a diagonal. Some of its numbers are composite.',
+           'Those bright streaks are rich in primes, but they have gaps.'),
+ 'tags': ['shorts', 'math', 'prime diagonals', 'python', 'math visualization'],
+ 'hashtags': '#Shorts #Math #Python'}
 
+if __name__ == "__main__":
+    main()
