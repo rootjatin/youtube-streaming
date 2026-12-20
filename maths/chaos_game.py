@@ -1,6 +1,7 @@
 
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
+# Output ; https://youtube.com/shorts/h5VcrRjW0Qo?feature=share
 import argparse
 from functools import lru_cache
 import math
