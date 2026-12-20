@@ -2,6 +2,11 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output ; https://youtube.com/shorts/h5VcrRjW0Qo?feature=share
+'''
+Sources
+THE CHAOS GAME — https://en.wikipedia.org/wiki/Chaos_game
+'''
+
 import argparse
 from functools import lru_cache
 import math
