@@ -297,4 +297,36 @@ def scene(state,t):
     center(im,744,['1','1 + 2 = 3','ODD = BRIGHT','ODD + ODD = EVEN','2 × 2 × 2 × …','128 ROWS'][b],GOLD)
     return im
 
+VIDEO = {'slug': '06_pascal',
+ 'title': 'I Colored Every Odd Number in Pascal’s Triangle',
+ 'headline': 'I Colored Every Odd\nNumber in Pascal’s\nTriangle',
+ 'eyebrow': 'PASCAL’S TRIANGLE',
+ 'accent': '#9fe6ff',
+ 'panel': '#0a1724',
+ 'model': 'ODD AND EVEN',
+ 'seed': 446,
+ 'sound': 58,
+ 'description': 'Put a one at the top and a one on each edge. Coloring by odd '
+                'and even reveals a Sierpiński triangle.',
+ 'method': 'I’ll light up the odd numbers and dim the even ones. Two odd '
+           'parents make an even sum. So do two even parents.',
+ 'sources': [('PASCAL’S TRIANGLE',
+              'https://en.wikipedia.org/wiki/Pascal%27s_triangle')],
+ 'cues': ('Start with a single one',
+          'Add the two above',
+          'Keep only the odd entries',
+          'Why the gaps?',
+          'Watch the row double',
+          'An old friend appears'),
+ 'beats': ('Put a one at the top and a one on each edge.',
+           'Each inside number is the sum of the two just above it.',
+           'I’ll light up the odd numbers and dim the even ones.',
+           'Two odd parents make an even sum. So do two even parents.',
+           'At 16, 32 and 64 rows, the same triangular design returns.',
+           'Coloring by odd and even reveals a Sierpiński triangle.'),
+ 'tags': ['shorts', 'math', 'odd and even', 'python', 'math visualization'],
+ 'hashtags': '#Shorts #Math #Python'}
+
+if __name__ == "__main__":
+    main()
 
