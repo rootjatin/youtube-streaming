@@ -301,4 +301,36 @@ def scene(state,t):
     center(im,747,{1:'3 × 2 = 6',2:'12 × 2 = 24 → 4'}.get(b,'k → 2k  (mod '+str(n)+')'),GOLD)
     return im
 
+VIDEO = {'slug': '07_times_heart',
+ 'title': 'The Times Tables Draw a Heart on a Circle',
+ 'headline': 'The Times Tables\nDraw a Heart\non a Circle',
+ 'eyebrow': 'MODULAR MULTIPLICATION',
+ 'accent': '#83f3e4',
+ 'panel': '#0a1724',
+ 'model': 'TIMES TABLE',
+ 'seed': 447,
+ 'sound': 60,
+ 'description': 'I marked equally spaced points around a circle, starting at '
+                'zero. The heart is the envelope of the lines. Watch the gold '
+                'outline.',
+ 'method': 'On a circle of 20 points, 12 doubles to 24, which wraps to four. '
+           'I’m keeping the doubling rule and adding more points.',
+ 'sources': [('MODULAR MULTIPLICATION',
+              'https://en.wikipedia.org/wiki/Cardioid')],
+ 'cues': ('Can straight lines draw a heart?',
+          'Double the number',
+          'Wrap around at 20',
+          'Add more points',
+          'Watch the inner edge',
+          'That curve is a cardioid'),
+ 'beats': ('I marked equally spaced points around a circle, starting at zero.',
+           'Connect each number to twice its value. Three connects to six.',
+           'On a circle of 20 points, 12 doubles to 24, which wraps to four.',
+           'I’m keeping the doubling rule and adding more points.',
+           'The straight lines start to trace a curved boundary.',
+           'The heart is the envelope of the lines. Watch the gold outline.'),
+ 'tags': ['shorts', 'math', 'times table', 'python', 'math visualization'],
+ 'hashtags': '#Shorts #Math #Python'}
 
+if __name__ == "__main__":
+    main()
