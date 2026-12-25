@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
+# https://youtube.com/shorts/5C1-DBBCG1k?feature=share
 '''
 Sources
 COLLATZ CONJECTURE — https://en.wikipedia.org/wiki/Collatz_conjecture
