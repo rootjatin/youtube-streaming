@@ -370,3 +370,5 @@ VIDEO = {'slug': '10_collatz_tree',
  'hashtags': '#Shorts #Math #Python'}
 
 
+if __name__ == "__main__":
+    main()
