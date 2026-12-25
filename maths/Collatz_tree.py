@@ -328,4 +328,45 @@ def scene(state,t):
     center(im,236,'EVEN  ÷ 2      ODD  × 3 + 1',CYAN,18)
     return im
 
+VIDEO = {'slug': '10_collatz_tree',
+ 'title': 'I Turned the Collatz Problem Into a Tree',
+ 'headline': 'I Turned the Collatz\nProblem Into a Tree',
+ 'eyebrow': 'COLLATZ CONJECTURE',
+ 'accent': '#83f3e4',
+ 'panel': '#0a1724',
+ 'model': 'REVERSE ITERATION',
+ 'seed': 450,
+ 'sound': 66,
+ 'description': 'The Collatz puzzle asks whether every positive integer '
+                'eventually reaches one. This tree shows numbers we know reach '
+                'one. It can’t prove they all do.',
+ 'method': 'An odd number becomes three times itself plus one. Five goes to '
+           'sixteen. Sixteen has two parents, five and thirty-two. Both paths '
+           'lead to one.',
+ 'sources': [('COLLATZ CONJECTURE',
+              'https://en.wikipedia.org/wiki/Collatz_conjecture')],
+ 'cues': ('Start at the finish',
+          'Walk backward',
+          'Where does a branch come from?',
+          'Grow both paths',
+          'Trace a single route',
+          'Does every number belong?'),
+ 'beats': ('The Collatz puzzle asks whether every positive integer eventually '
+           'reaches one.',
+           'An even number gets halved. Going backward, we can always double.',
+           'An odd number becomes three times itself plus one. Five goes to '
+           'sixteen.',
+           'Sixteen has two parents, five and thirty-two. Both paths lead to '
+           'one.',
+           'Follow the highlighted path from 13. Even steps halve, odd steps '
+           'triple and add one.',
+           'This tree shows numbers we know reach one. It can’t prove they all '
+           'do.'),
+ 'tags': ['shorts',
+          'math',
+          'reverse iteration',
+          'python',
+          'math visualization'],
+ 'hashtags': '#Shorts #Math #Python'}
+
 
