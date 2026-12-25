@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
+'''
+Sources
+COLLATZ CONJECTURE — https://en.wikipedia.org/wiki/Collatz_conjecture
+'''
 import argparse
 from functools import lru_cache
 import math
