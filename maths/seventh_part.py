@@ -377,3 +377,6 @@ VIDEO = {'slug': '011_sevenths',
  'tags': ['Cyclic numbers', 'math visualization', 'Python', 'number theory'],
  'hashtags': '#Shorts #Math #Python'}
 
+
+if __name__ == "__main__":
+    main()
