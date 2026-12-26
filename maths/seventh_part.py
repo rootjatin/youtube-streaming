@@ -2,6 +2,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://www.youtube.com/shorts/Tu3EtaIIWP4
+'''
+Sources
+Cyclic numbers — https://en.wikipedia.org/wiki/142857
+'''
 import argparse
 from functools import lru_cache
 import math
