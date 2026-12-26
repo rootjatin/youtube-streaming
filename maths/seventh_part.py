@@ -344,4 +344,36 @@ def draw(im,b,u,t,a):
     elif b==5: label(im,270,742,'999999'[:1+int(10*u)],GOLD,43)
     else: label(im,270,742,'INNER RING  /  REMAINDERS' if b==4 else 'READ CLOCKWISE FROM THE TOP',a,16)
 
+VIDEO = {'slug': '011_sevenths',
+ 'title': 'Why Does 1/7 Keep Rearranging Its Digits?',
+ 'headline': 'The spinning\nsevenths',
+ 'eyebrow': '011    /    CYCLIC NUMBERS',
+ 'accent': '#74ffe2',
+ 'panel': '#091522',
+ 'model': 'CYCLIC NUMBERS',
+ 'seed': 911,
+ 'sound': 55,
+ 'description': 'One seventh repeats six digits. Watch what happens when I '
+                'double it. Multiply the repeating block by seven. Every digit '
+                'turns into a nine.',
+ 'method': 'The inner ring shows remainders before each decimal digit. Digits '
+           'repeat indefinitely.',
+ 'sources': [('Cyclic numbers', 'https://en.wikipedia.org/wiki/142857')],
+ 'cues': ('One seventh',
+          'Two sevenths',
+          'Three sevenths',
+          'Follow the remainder',
+          'Six starting points',
+          'One last multiplication'),
+ 'beats': ('One seventh repeats six digits. Watch what happens when I double '
+           'it.',
+           'The one and the four just slipped around to the end.',
+           'Three sevenths starts on four. The order around the wheel never '
+           'changes.',
+           'In long division, each remainder tells us which digit comes next.',
+           'All six possible nonzero remainders lie on this one loop.',
+           'Multiply the repeating block by seven. Every digit turns into a '
+           'nine.'),
+ 'tags': ['Cyclic numbers', 'math visualization', 'Python', 'number theory'],
+ 'hashtags': '#Shorts #Math #Python'}
 
