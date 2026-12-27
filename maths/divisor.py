@@ -1,5 +1,3 @@
-
-
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://youtube.com/shorts/stJKGU8XRsw?feature=share 
