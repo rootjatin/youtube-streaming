@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://youtube.com/shorts/stJKGU8XRsw?feature=share 
+'''
+Sources
+Divisor function — https://en.wikipedia.org/wiki/Divisor_function
+'''
 import argparse
 from functools import lru_cache
 import math
@@ -42,7 +46,7 @@ def mix(a,b,u):
 
 @lru_cache(maxsize=128)
 def font(size,family='sans',bold=False):
-    choices={'sans':'DejaVuSans','serif':'DejaVuSerif','mono':'DejaVuSansMono','italic':'DejaVuSerif'}
+    choices={'sans':'DejaVuSans','serif':'DejaVuSerif','mono':'DejaVuSansMono','italic':'DejaVuSerif'}utput :
     name=choices[family]+('-Italic' if family=='italic' else '-Bold' if bold else '')+'.ttf'
     for candidate in (str(Path(__file__).resolve().parent/'fonts'/name),name,str(Path('/usr/share/fonts/truetype/dejavu')/name)):
         try: return ImageFont.truetype(candidate,max(8,int(size)))
