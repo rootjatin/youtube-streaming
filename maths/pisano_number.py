@@ -2,6 +2,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # https://youtube.com/shorts/jtmcNP-iDyE
+'''
+Sources
+Pisano period — https://en.wikipedia.org/wiki/Pisano_period
+'''
 import argparse
 from functools import lru_cache
 import math
