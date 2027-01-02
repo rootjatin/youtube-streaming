@@ -338,3 +338,37 @@ def draw(im,b,u,t,a):
     label(im,270,749,['0/1       1/1','(0 + 1) / (1 + 1) = 1/2','(0 + 1) / (1 + 2) = 1/3','0   <   1/3   <   1/2','(1 + 1) / (2 + 1) = 2/3','(1 + 1) / (3 + 2) = 2/5'][b],GOLD,22)
 
 
+VIDEO = {'slug': '019_ford_circles',
+ 'title': 'The Fractions That Fit Perfectly Between Two Circles',
+ 'headline': 'Fractions in\nthe gaps',
+ 'eyebrow': '019    /    FORD CIRCLES',
+ 'accent': '#6eebff',
+ 'panel': '#091522',
+ 'model': 'FORD CIRCLES',
+ 'seed': 919,
+ 'sound': 55,
+ 'description': 'These circles touch. One sits at zero, the other at one. '
+                'Between one third and one half comes two fifths. Every gap '
+                'opens two more.',
+ 'method': 'Reduced fractions p/q have radius 1/(2q²). The mediant rule here '
+           'uses tangent neighbors.',
+ 'sources': [('Ford circles', 'https://en.wikipedia.org/wiki/Ford_circle')],
+ 'cues': ('Two neighbors',
+          'Find the middle',
+          'Add straight down',
+          'Not halfway',
+          'On the other side',
+          'Keep going'),
+ 'beats': ('These circles touch. One sits at zero, the other at one.',
+           'A smaller circle fits the gap. Its landing point is one half.',
+           'Add the top numbers, then the bottom numbers. Zero plus one over '
+           'one plus two.',
+           'That gives one third. Notice it’s closer to one half than to zero.',
+           'Between one half and one, the same trick gives two thirds.',
+           'Between one third and one half comes two fifths. Every gap opens '
+           'two more.'),
+ 'tags': ['Ford circles', 'math visualization', 'Python', 'number theory'],
+ 'hashtags': '#Shorts #Math #Python'}
+
+if __name__ == "__main__":
+    main()
